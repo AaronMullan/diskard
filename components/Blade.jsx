@@ -1,5 +1,5 @@
 /* eslint-disable max-len */
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import useMediaQuery from '../hooks/useMediaQuery';
 import randomBorderRadiusGenerator from '../utils/randomBorderRadiusGenerator';
@@ -11,9 +11,16 @@ export default function Hero({
   const isDesktop = useMediaQuery('(min-width: 960px)');
   const flexDirection = isDesktop ? shouldReverse : 'column';
   const desktopJustification = reverse ? 'right' : 'left';
-  const randomBorderRadius = randomBorderRadiusGenerator();
-  const randomOtherBorderRadius = randomBorderRadiusGenerator();
-  const randomImageRadius = randomBorderRadiusGenerator();
+  // Random values differ between server and client, so the first render uses a
+  // fixed shape and the blobs are randomized after mount to avoid a hydration mismatch.
+  const [radii, setRadii] = useState({ background: '50%', other: '50%', image: '50%' });
+  useEffect(() => {
+    setRadii({
+      background: randomBorderRadiusGenerator(),
+      other: randomBorderRadiusGenerator(),
+      image: randomBorderRadiusGenerator(),
+    });
+  }, []);
   const imageSize = isDesktop ? 350 : 250;
   const backGroundSize = isDesktop ? '300px' : '250px';
 
@@ -52,7 +59,7 @@ export default function Hero({
             width: backGroundSize,
             background: '#00bcaa',
             zIndex: -2,
-            borderRadius: randomOtherBorderRadius,
+            borderRadius: radii.other,
           }}
           />
           <div style={{
@@ -61,7 +68,7 @@ export default function Hero({
             width: backGroundSize,
             background: '#F5B587',
             zIndex: -1,
-            borderRadius: randomBorderRadius,
+            borderRadius: radii.background,
           }}
           />
           <Image
@@ -70,7 +77,7 @@ export default function Hero({
             height={imageSize}
             alt={altText}
             style={{
-              borderRadius: randomImageRadius,
+              borderRadius: radii.image,
             }}
           />
         </div>

@@ -8,7 +8,7 @@ export default function Document() {
     <Html>
       <Head>
         <link
-          href="https://fonts.googleapis.com/css2?family=amily=Domine&family=Sen&display=optional"
+          href="https://fonts.googleapis.com/css2?family=Domine&family=Sen&display=optional"
           rel="stylesheet"
         />
       </Head>
