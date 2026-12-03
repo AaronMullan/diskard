@@ -31,7 +31,7 @@ It is a parody of a subscription-service landing page and a layout and component
 
 ## Running locally
 
-Requires Node.js 16+.
+Requires Node.js 24.
 
 ```bash
 git clone https://github.com/AaronMullan/diskard.git
