@@ -30,7 +30,7 @@ function ContactCard({
             src={image}
             height={20}
             width={20}
-            alt="Ridwell Logo"
+            alt=""
             sizes="(max-width: 768px) 100vw,
               (max-width: 1200px) 50vw,
               33vw"
