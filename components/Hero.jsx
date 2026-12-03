@@ -34,10 +34,10 @@ export default function Hero({
         flexDirection: 'column',
         justifyContent: 'center',
         backgroundImage: isDesktop ? null : `url(${image})`,
-        'aria-label': isDesktop ? null : altText,
         backgroundRepeat: 'no-repeat',
       }}
       >
+        {!isDesktop && <span role="img" aria-label={altText} />}
         <div style={{
           backgroundColor: isDesktop ? null : 'hsla(0,0%,0%, .25)',
         }}
@@ -52,17 +52,19 @@ export default function Hero({
           <p>{text}</p>
         </div>
       </div>
-      <div style={{
-        height: isDesktop ? '80vh' : '50vw',
-        width: '50%',
-        position: 'relative',
-        display: isDesktop ? 'flex' : 'none',
-        alignItems: 'center',
-        justifyContent: 'center',
-        backgroundImage: isDesktop ? `url(${image})` : null,
-        'aria-label': isDesktop ? altText : null,
-        backgroundSize: 'cover',
-      }}
+      <div
+        role="img"
+        aria-label={altText}
+        style={{
+          height: isDesktop ? '80vh' : '50vw',
+          width: '50%',
+          position: 'relative',
+          display: isDesktop ? 'flex' : 'none',
+          alignItems: 'center',
+          justifyContent: 'center',
+          backgroundImage: isDesktop ? `url(${image})` : null,
+          backgroundSize: 'cover',
+        }}
       />
     </div>
   );

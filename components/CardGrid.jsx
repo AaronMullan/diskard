@@ -12,7 +12,9 @@ export default function CardGrid({ data }) {
           <h2>Everything you need to know</h2>
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: isDesktop ? '1fr 1fr' : '1fr', gap: '50px' }}>
-          {data.map((element) => (<Card title={element.title} image={element.image} link={element.link} />))}
+          {data.map((element) => (
+            <Card key={element.link} title={element.title} image={element.image} link={element.link} />
+          ))}
         </div>
       </div>
     </div>

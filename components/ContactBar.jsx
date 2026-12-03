@@ -9,6 +9,7 @@ export default function ContactBar({ data }) {
     >
       {data.map((el) => (
         <ContactCard
+          key={el.href}
           text={el.text}
           href={el.href}
           linkText={el.linkText}
