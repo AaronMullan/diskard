@@ -12,9 +12,7 @@ export default function Button({
     isSubmit
       ? <button type="submit" style={buttonStyles} className="button">{buttonText}</button>
       : (
-        <Link href={url}>
-          <button type="button" style={buttonStyles} className="button">{buttonText}</button>
-        </Link>
+        <Link href={url} style={buttonStyles} className="button">{buttonText}</Link>
       )
   );
 }

@@ -1,17 +1,12 @@
 /* eslint-disable max-len */
 import React from 'react';
-import Head from 'next/head';
-import Layout, { siteTitle } from '../components/layout';
+import Layout from '../components/layout';
 import Blade from '../components/Blade';
 import Callout from '../components/Callout';
 
-export default function Categories() {
+export default function Opacity() {
   return (
-    <Layout categories>
-      <Head>
-        <title>{siteTitle}</title>
-      </Head>
-
+    <Layout title="Opacity">
       <Blade
         image="/images/unknowables.png"
         headline="Our ways are deliberately opaque."

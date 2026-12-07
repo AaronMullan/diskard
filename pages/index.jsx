@@ -1,17 +1,13 @@
 /* eslint-disable max-len */
 import React from 'react';
-import Head from 'next/head';
-import Layout, { siteTitle } from '../components/layout';
+import Layout from '../components/layout';
 import Hero from '../components/Hero';
 import Blade from '../components/Blade';
 import Callout from '../components/Callout';
 
 export default function Home() {
   return (
-    <Layout home>
-      <Head>
-        <title>{siteTitle}</title>
-      </Head>
+    <Layout title="Premium Waste, Personalized">
       <div className="box">
         <Hero
           headline="Premium Waste, Personalized."

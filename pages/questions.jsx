@@ -1,5 +1,4 @@
 import React from 'react';
-import Head from 'next/head';
 import Layout from '../components/layout';
 import CardGrid from '../components/CardGrid';
 import ContactBar from '../components/ContactBar';
@@ -8,10 +7,7 @@ import contactCardData from '../data/contactCardData';
 
 export default function Questions() {
   return (
-    <Layout>
-      <Head>
-        <title>Diskard FAQ</title>
-      </Head>
+    <Layout title="Questions">
       <div>
         <div style={{
           backgroundColor: '#FDF4ED',

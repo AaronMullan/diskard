@@ -44,7 +44,7 @@ export default function Header() {
         >
           <div style={{ display: 'flex', flexDirection: 'row' }}>
             <div>
-              {!isDesktop && <HeaderLinksMobile isDesktop={isDesktop} /> }
+              {!isDesktop && <HeaderLinksMobile /> }
             </div>
             <div style={{
               height: '2rem', width: '120px', display: 'inline-block', marginLeft: isDesktop ? null : '20px',

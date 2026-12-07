@@ -3,7 +3,7 @@ import React from 'react';
 import Button from './Button';
 import useMediaQuery from '../hooks/useMediaQuery';
 
-export default function Hero() {
+export default function Callout() {
   const isDesktop = useMediaQuery('(min-width: 960px)');
   return (
     <div style={{ display: 'flex', flexDirection: 'row', width: '100%' }}>
