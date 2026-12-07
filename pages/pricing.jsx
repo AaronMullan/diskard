@@ -1,16 +1,11 @@
 /* eslint-disable max-len */
 import React from 'react';
-import Head from 'next/head';
-import Layout, { siteTitle } from '../components/layout';
+import Layout from '../components/layout';
 import Blade from '../components/Blade';
 
-export default function Categories() {
+export default function Pricing() {
   return (
-    <Layout categories>
-      <Head>
-        <title>{siteTitle}</title>
-      </Head>
-
+    <Layout title="Pricing">
       <Blade
         image="/images/clothesPile.png"
         headline="Your neighbors already signed up"

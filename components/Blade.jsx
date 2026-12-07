@@ -4,7 +4,7 @@ import Image from 'next/image';
 import useMediaQuery from '../hooks/useMediaQuery';
 import randomBorderRadiusGenerator from '../utils/randomBorderRadiusGenerator';
 
-export default function Hero({
+export default function Blade({
   image, headline, text, reverse, bladeStyles, altText = 'alternate text required',
 }) {
   const shouldReverse = reverse ? 'row-reverse' : 'row';

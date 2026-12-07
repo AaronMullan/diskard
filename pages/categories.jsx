@@ -1,16 +1,12 @@
 /* eslint-disable max-len */
 import React from 'react';
-import Head from 'next/head';
-import Layout, { siteTitle } from '../components/layout';
+import Layout from '../components/layout';
 import Hero from '../components/Hero';
 import Blade from '../components/Blade';
 
 export default function Categories() {
   return (
-    <Layout categories>
-      <Head>
-        <title>{siteTitle}</title>
-      </Head>
+    <Layout title="What We Bring">
       <div className="box">
         <Hero
           headline="Recyclable and reusable stuff, delivered right to your front porch."

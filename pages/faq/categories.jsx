@@ -2,7 +2,7 @@
 import React from 'react';
 import FAQ from '../../components/FAQ';
 
-export default function Categories() {
+export default function CategoriesFaq() {
   return (
     <FAQ
       title="Categories"
