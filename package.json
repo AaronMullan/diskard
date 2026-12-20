@@ -9,15 +9,15 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "13.0.0",
-    "react": "18.2.0",
+    "next": "15.5.31",
+    "react": "18.3.1",
     "react-burger-menu": "^3.0.8",
-    "react-dom": "18.2.0"
+    "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "eslint": "8.26.0",
+    "eslint": "8.57.1",
     "eslint-config-airbnb": "^19.0.4",
-    "eslint-config-next": "13.0.0",
+    "eslint-config-next": "15.5.31",
     "eslint-plugin-import": "^2.26.0",
     "eslint-plugin-jsx-a11y": "^6.6.1",
     "eslint-plugin-react": "^7.31.10",
@@ -25,5 +25,9 @@
   },
   "engines": {
     "node": "24.x"
+  },
+  "overrides": {
+    "postcss": "^8.5.35",
+    "file-entry-cache": "^8.0.0"
   }
 }

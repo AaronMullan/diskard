@@ -24,7 +24,7 @@ It is a parody of a subscription-service landing page and a layout and component
 
 ## Tech stack
 
-- Next.js 13 (Pages Router), React 18, JavaScript
+- Next.js 15 (Pages Router), React 18, JavaScript
 - `react-burger-menu`, `next/image`
 - CSS Modules plus inline styles
 - ESLint with the Airbnb config and `jsx-a11y`
